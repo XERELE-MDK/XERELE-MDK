@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=XERELE-MDK&fontColor=ffffff&fontSize=48&desc=From%20the%20microcontroller%20to%20the%20web%20app&descAlignY=72&descSize=16" alt="XERELE-MDK banner" width="100%" />
 
 <a href="https://github.com/XERELE-MDK">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3500&pause=800&color=4FC3F7&center=true&vCenter=true&width=600&lines=2nd-year+engineering+student+%E2%80%94+IT%2C+Networks+%26+Telecom;Full-stack%2C+mobile+%26+Linux+developer;Networking%3A+OSPF%2C+BGP%2C+VLAN%2C+mobile+networks;Embedded%3A+ESP32%2C+STM32%2C+Arduino" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3500&pause=800&color=4FC3F7&center=true&vCenter=true&width=600&lines=Engineering+student+%E2%80%94+Software%2C+Networks%2C+Telecom+%26+IoT;Full-stack%2C+mobile+%26+Linux+developer;Networking%3A+OSPF%2C+BGP%2C+VLAN%2C+mobile+networks;Embedded+%26+IoT%3A+ESP32%2C+STM32%2C+Arduino%2C+Raspberry+Pi" alt="Typing intro" />
 </a>
 
 </div>
@@ -18,9 +18,9 @@
 
 ## 👋 About me
 
-I'm a **2nd-year engineering student in Computer Science, Networks and Telecommunications (IRT)**.
+I'm an **engineering student in computer science, networks, telecommunications and IoT**.
 
-I work across four fields: **software**, **networks**, **telecommunications** and **electronics**.
+I work across five fields: **software**, **networks**, **telecommunications**, **electronics** and **IoT**.
 I like building complete systems, from a sensor wired to a microcontroller up to the server and the web or mobile app that shows its data.
 
 - 🌱 Currently into embedded systems, machine learning and network architecture
@@ -34,6 +34,7 @@ I like building complete systems, from a sensor wired to a microcontroller up to
 | 🌐 **Networks** | Network administration & monitoring · routing and switching (OSPF, BGP, RIP) · VLANs · mobile networks · antennas |
 | 📡 **Telecom** | Channel coding · digital communications |
 | 🔌 **Electronics** | Computer architecture · logic circuits · assembly · microcontrollers (Arduino, ESP32, STM32) · I2C, SPI, UART · Proteus |
+| 🛰️ **IoT** | Connected devices and sensor stations · ESP32, STM32, Arduino, Raspberry Pi · end-to-end chains from the sensor to the server and the dashboard |
 
 ## 🛠️ Tech stack
 
