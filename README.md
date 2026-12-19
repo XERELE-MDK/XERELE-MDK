@@ -8,6 +8,14 @@
 
 </div>
 
+<div align="center">
+
+<a href="https://t.me/MDK06All"><img src="https://img.shields.io/badge/Telegram-@MDK06All-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
+<img src="https://img.shields.io/badge/Discord-mdk06all-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord: mdk06all" />
+<a href="https://www.reddit.com/user/XERELE_MDK"><img src="https://img.shields.io/badge/Reddit-u%2FXERELE__MDK-FF4500?style=for-the-badge&logo=reddit&logoColor=white" alt="Reddit" /></a>
+
+</div>
+
 ## 👋 About me
 
 I'm a **2nd-year engineering student in Computer Science, Networks and Telecommunications (IRT)**.
